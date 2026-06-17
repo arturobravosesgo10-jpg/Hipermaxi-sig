@@ -1,0 +1,148 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#121212;
+  color:white;
+  transition:0.3s;
+}
+
+header{
+  background:#ff7b00;
+  padding:20px;
+  text-align:center;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header h1{
+  font-size:22px;
+}
+
+#modoBtn{
+  background:white;
+  color:#ff7b00;
+  border:none;
+  padding:10px 15px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.container{
+  width:90%;
+  margin:auto;
+  margin-top:30px;
+}
+
+.formulario,
+.tabla-container,
+.grafico-container{
+  background:#1f1f1f;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:30px;
+  box-shadow:0px 2px 10px rgba(0,0,0,0.3);
+}
+
+.formulario h2,
+.tabla-container h2,
+.grafico-container h2{
+  margin-bottom:15px;
+  color:#ff7b00;
+}
+
+.formulario input,
+.formulario select,
+#busqueda{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:10px;
+  background:#2c2c2c;
+  color:white;
+}
+
+.formulario button{
+  width:100%;
+  padding:12px;
+  border:none;
+  background:#ff7b00;
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.formulario button:hover{
+  background:#e56d00;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+table th{
+  background:#ff7b00;
+  padding:12px;
+}
+
+table td{
+  padding:12px;
+  text-align:center;
+  border-bottom:1px solid #333;
+}
+
+.disponible{
+  color:#00ff88;
+  font-weight:bold;
+}
+
+.agotado{
+  color:#ff4d4d;
+  font-weight:bold;
+}
+
+.btn-editar{
+  background:#ffc107;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-right:5px;
+}
+
+.btn-eliminar{
+  background:#dc3545;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.light-mode{
+  background:#f4f4f4;
+  color:black;
+}
+
+.light-mode .formulario,
+.light-mode .tabla-container,
+.light-mode .grafico-container{
+  background:white;
+}
+
+.light-mode input,
+.light-mode select{
+  background:#eee;
+  color:black;
+}

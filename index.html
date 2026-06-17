@@ -1,0 +1,120 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hipermaxi SIG</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+
+  <h1>Sistema de Gestión - Hipermaxi</h1>
+
+  <button id="modoBtn" onclick="cambiarModo()">
+    Modo Claro
+  </button>
+
+</header>
+
+<div class="container">
+
+  <div class="formulario">
+
+    <h2>Registrar Producto</h2>
+
+    <input 
+      type="text" 
+      id="nombre" 
+      placeholder="Nombre del producto"
+    >
+
+    <select id="categoria">
+
+      <option value="">
+        Seleccionar categoría
+      </option>
+
+      <option>Bebidas</option>
+      <option>Limpieza</option>
+      <option>Snacks</option>
+      <option>Lácteos</option>
+      <option>Abarrotes</option>
+
+    </select>
+
+    <input 
+      type="number" 
+      id="precio" 
+      placeholder="Precio"
+    >
+
+    <input 
+      type="number" 
+      id="stock" 
+      placeholder="Stock"
+    >
+
+    <button onclick="agregarProducto()">
+      Guardar Producto
+    </button>
+
+  </div>
+
+  <div class="grafico-container">
+
+    <h2>Productos por Categoría</h2>
+
+    <canvas id="graficoCategorias"></canvas>
+
+  </div>
+
+  <div class="tabla-container">
+
+    <h2>Inventario</h2>
+
+    <input 
+      type="text"
+      id="busqueda"
+      placeholder="Buscar producto..."
+      onkeyup="buscarProducto()"
+    >
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>Producto</th>
+          <th>Categoría</th>
+          <th>Precio</th>
+          <th>Stock</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="tablaProductos">
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
